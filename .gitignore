@@ -1,0 +1,27 @@
+Python
+pycache/
+*.py[cod]
+venv/
+env/
+.venv/
+Environment
+.env
+!.env.example
+Vector store
+chroma_db/
+HuggingFace cache
+.cache/
+Data PDFs
+data/*.pdf
+Node
+node_modules/
+frontend/dist/
+frontend/build/
+IDEs
+.vscode/
+.idea/
+OS
+.DS_Store
+Thumbs.db
+Logs
+*.log
